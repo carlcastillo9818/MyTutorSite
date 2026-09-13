@@ -1053,12 +1053,13 @@ Apply the logic above to other elements on your webpage.*/
     }
 
     /* Ensure videos fit screen width */
-    #firstprojvid,
-    #secondprojvid,
+    #firstprojectvid,
+    #secondprojectvid,
     #thirdprojectvid,
     #fourthprojectvid,
     #fifthprojectvid,
-    #sixthprojectvid {
+    #sixthprojectvid,
+    #seventhprojectvid {
         width: 100%;
         height: auto;
         /* Maintain aspect ratio */
