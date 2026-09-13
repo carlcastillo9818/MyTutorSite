@@ -40,6 +40,25 @@ website to get icons to put in css code : https: //fontawesome.com/v4/
 the width and height properties (and min/max properties) of all elements includes content, padding and border.*/
 }
 
+/* html,
+body: Selects both the root HTML element and the body container so the rules apply to the entire page wrapper. margin: 0;
+: Removes default margins applied by web browsers,
+eliminating unwanted white borders around the edges of the screen. padding: 0;
+: Removes default inner spacing on the main document. min-height: 100vh;
+: Sets the minimum height of the document body to 100% of the viewport height (vh),
+forcing the page background to cover the entire screen even when there isn't enough content to fill it.
+
+background-color: #003366;
+: Applies the dark blue background color to the full height and width of the window. */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: #003366;
+}
+
 /* class selector uses . sign.
  A class selector allows you to define style rules that apply to any
 element with a class attribute equal to a certain value.*/
