@@ -829,6 +829,27 @@ credits to the following source: https: //codepen.io/magraytariq/pen/QWOrBQE
     text-shadow: 2px 2px 3px black;
 }
 
+.vice-city-btn {
+    margin-top: 20px;
+    /* Increase or decrease this number to adjust the spacing */
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #ff4fa3;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(255, 79, 163, 0.35);
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.vice-city-btn:hover {
+    background-color: #e63e90;
+    transform: translateY(-2px);
+}
+
 #mySiteFooter
 {
     /* adjusted color and text for the footer element*/
@@ -1287,6 +1308,19 @@ Apply the logic above to other elements on your webpage.*/
         border: 0.2em black solid;
         padding-left: 5px;
         padding-right: 5px;
+    }
+
+    #gameSection {
+        text-align: center;
+        padding-bottom: 16px;
+    }
+
+    .vice-city-btn {
+        display: block;
+        width: fit-content;
+        max-width: 100%;
+        margin: 20px auto 12px;
+        text-align: center;
     }
 
     #myContactPage {
