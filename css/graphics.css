@@ -246,11 +246,11 @@ that will move and show each project like an image slideshow but instead with yo
 }
 
 
-#firstprojvid {
+#firstprojectvid {
     width: 100%;
 }
 
-#secondprojvid
+#secondprojectvid
 {
    width: 100%;
 }
@@ -272,6 +272,9 @@ that will move and show each project like an image slideshow but instead with yo
     width: 100%;
 }
 
+#seventhprojectvid {
+    width: 100%;
+}
 
 #myAboutPage
 {
